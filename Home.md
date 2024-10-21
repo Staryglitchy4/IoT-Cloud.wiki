@@ -2,6 +2,20 @@
 
 El código utiliza el sensor MPU6050, un acelerómetro y giroscopio de 3 ejes; para obtener lecturas de aceleración y velocidad angular. Estas lecturas se envían a la plataforma Arduino Cloud, conectando el ESP8266MOD a una red. Luego, los datos se muestran en un Dashboard dentro de Arduino Cloud, lo que permite visualizar las lecturas de forma remota. El objetivo es obtener y monitorear las lecturas sin estar presentes físicamente, es decir, mediante una conexión remota. En este caso, el código solo obtiene y muestra las lecturas del MPU6050, sin importar que el dispositivo receptor esté en una red distinta.
 
+Para empezar a usar Arduino Cloud, tenemos que registrar nuestras variables en la nube, además de registrar nuestra tarjeta de evaluación con microcontrolador.
+
+<img src="https://github.com/user-attachments/assets/107bd920-7b1d-4871-a9d1-aadc5ef31e56" width=75% height=75%>
+
+Usaremos dos variables, una para los ángulos (Giroscopio) y otra para la aceleración; en este caso serán Strings para imprimir los valores para cada eje (X, Y y Z). Una vez asociado el dispositivo le ingresamos las credenciales de la red, esto para poder comunicarse con el servidor de Arduino.
+
+<img src="https://github.com/user-attachments/assets/ae3db8a8-589d-4028-a396-b914ba772bc7" width=75% height=75%>
+
+En la sección de Sketch podemos programar el microcontrolador, además de ingresar las librerías necesarias para el correcto funcionamiento del MPU60550.
+
+<img src="https://github.com/user-attachments/assets/cc1cc1e9-e1df-4007-9aab-6297b82f41a7" width=75% height=75%>
+
+En la sección de dashboard podemos generar widgets para visualizar los valores de las variables en la nube, estos widgets también podemos visualizarlos por medio de la app IoT Remote.
+
 <img src="https://github.com/user-attachments/assets/08d01c58-ebaf-4a64-96ff-ceabd01a64a0" width=25% height=25%>
 <img src="https://github.com/user-attachments/assets/aa899177-c05f-4534-8d57-337fe4ba1ed1" width=25% height=25%>
 
