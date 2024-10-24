@@ -12,7 +12,7 @@ Usaremos dos variables, una para los ángulos (Giroscopio) y otra para la aceler
 
 <img src="https://github.com/user-attachments/assets/ae3db8a8-589d-4028-a396-b914ba772bc7" width=75% height=75%>
 
-En la sección de Sketch podemos programar el microcontrolador, además de ingresar las librerías necesarias para el correcto funcionamiento del MPU60550, el código se integra en este mismo repositorio en la sección **Code**.
+En la sección de Sketch podemos programar el microcontrolador, además de ingresar las librerías necesarias para el correcto funcionamiento del MPU60550, el código usado se encuentra en este mismo repositorio en la sección **Code**.
 
 <img src="https://github.com/user-attachments/assets/cc1cc1e9-e1df-4007-9aab-6297b82f41a7" width=75% height=75%>
 
