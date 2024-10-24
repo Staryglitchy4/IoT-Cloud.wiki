@@ -26,6 +26,7 @@ En la sección de dashboard podemos generar widgets para visualizar los valores 
 En las imágenes se muestra la conexión del ESP al MPU, con alimentación de 3.3 V, usando la conexión I2C, GPIO5 al SCL y GPIO4 al SDA. Este posteriormente se conectó a la computadora donde se hicieron todas configuraciones y la subida del código al microcontrolador. Para verificar su funcionamiento se mostraron las lecturas del sensor en consola y adicionalmente en un celular se inicializó el Dashboard de la plataforma de Arduino Cloud, donde se mandaba la información del sensor a la red y página de Arduino.
 
 **Se anexa un video de su funcionamiento**
+
 [Funcionamiento de la conexion con Arduino Cloud](https://github.com/user-attachments/assets/41fb70b2-4a3c-4327-8626-6d5b2c51bd2c)
 
 Por lo tanto, lo que se espera observar es que el sensor tome lecturas de aceleración y velocidad angular, dichas lecturas deben cambiar con base en la orientación del sensor y cambio de posición; por parte del Arduino Cloud debemos presenciar dichos cambios en algún dispositivo que no tenga una conexión física con el microcontrolador, como es el caso del celular mostrado en el video, esto permite el manejo de dispositivos de manera remota.
